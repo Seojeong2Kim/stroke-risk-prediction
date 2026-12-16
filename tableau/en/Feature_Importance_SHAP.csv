@@ -1,0 +1,22 @@
+﻿Feature,Mean |SHAP|
+Age,1.50937
+Work type = Children,0.24403
+Work type = Self-employed,0.18246
+Work type = Private,0.15058
+Smoking = Never smoked,0.12679
+Gender = Male,0.12213
+Hypertension,0.1204
+BMI Missing,0.11755
+Avg Glucose Level,0.10936
+Residence = Rural,0.10555
+Smoking = Unknown,0.10343
+Work type = Government job,0.10021
+BMI,0.09667
+Married = Yes,0.07941
+Married = No,0.07395
+Residence = Urban,0.07373
+Gender = Female,0.0539
+Smoking = Smokes,0.04424
+Heart Disease,0.03649
+Smoking = Formerly smoked,0.00511
+Work type = Never worked,0.00025

@@ -1,0 +1,73 @@
+﻿Model,Imbalance Handling,Metric,Value,Threshold
+Logistic Regression,None,ROC-AUC,0.8465,0.5
+Logistic Regression,Random undersampling,ROC-AUC,0.8371,0.5
+Logistic Regression,Class weight,ROC-AUC,0.8472,0.5
+Logistic Regression,SMOTE,ROC-AUC,0.8425,0.5
+Random Forest,None,ROC-AUC,0.8206,0.5
+Random Forest,Random undersampling,ROC-AUC,0.8154,0.5
+Random Forest,Class weight,ROC-AUC,0.8252,0.5
+Random Forest,SMOTE,ROC-AUC,0.8064,0.5
+XGBoost,None,ROC-AUC,0.8351,0.5
+XGBoost,Random undersampling,ROC-AUC,0.8018,0.5
+XGBoost,Class weight,ROC-AUC,0.8259,0.5
+XGBoost,SMOTE,ROC-AUC,0.7926,0.5
+Logistic Regression,None,PR-AUC,0.2044,0.5
+Logistic Regression,Random undersampling,PR-AUC,0.1827,0.5
+Logistic Regression,Class weight,PR-AUC,0.2077,0.5
+Logistic Regression,SMOTE,PR-AUC,0.2075,0.5
+Random Forest,None,PR-AUC,0.1832,0.5
+Random Forest,Random undersampling,PR-AUC,0.1586,0.5
+Random Forest,Class weight,PR-AUC,0.1735,0.5
+Random Forest,SMOTE,PR-AUC,0.1424,0.5
+XGBoost,None,PR-AUC,0.1999,0.5
+XGBoost,Random undersampling,PR-AUC,0.1454,0.5
+XGBoost,Class weight,PR-AUC,0.1965,0.5
+XGBoost,SMOTE,PR-AUC,0.1585,0.5
+Logistic Regression,None,Recall,0.012,0.5
+Logistic Regression,Random undersampling,Recall,0.7992,0.5
+Logistic Regression,Class weight,Recall,0.7871,0.5
+Logistic Regression,SMOTE,Recall,0.7751,0.5
+Random Forest,None,Recall,0.004,0.5
+Random Forest,Random undersampling,Recall,0.8233,0.5
+Random Forest,Class weight,Recall,0.3052,0.5
+Random Forest,SMOTE,Recall,0.1687,0.5
+XGBoost,None,Recall,0.0442,0.5
+XGBoost,Random undersampling,Recall,0.759,0.5
+XGBoost,Class weight,Recall,0.6185,0.5
+XGBoost,SMOTE,Recall,0.249,0.5
+Logistic Regression,None,Precision,0.2308,0.5
+Logistic Regression,Random undersampling,Precision,0.1325,0.5
+Logistic Regression,Class weight,Precision,0.1385,0.5
+Logistic Regression,SMOTE,Precision,0.1387,0.5
+Random Forest,None,Precision,0.2,0.5
+Random Forest,Random undersampling,Precision,0.1259,0.5
+Random Forest,Class weight,Precision,0.1863,0.5
+Random Forest,SMOTE,Precision,0.2143,0.5
+XGBoost,None,Precision,0.44,0.5
+XGBoost,Random undersampling,Precision,0.1172,0.5
+XGBoost,Class weight,Precision,0.1482,0.5
+XGBoost,SMOTE,Precision,0.195,0.5
+Logistic Regression,None,F1,0.0229,0.5
+Logistic Regression,Random undersampling,F1,0.2273,0.5
+Logistic Regression,Class weight,F1,0.2356,0.5
+Logistic Regression,SMOTE,F1,0.2354,0.5
+Random Forest,None,F1,0.0079,0.5
+Random Forest,Random undersampling,F1,0.2184,0.5
+Random Forest,Class weight,F1,0.2314,0.5
+Random Forest,SMOTE,F1,0.1888,0.5
+XGBoost,None,F1,0.0803,0.5
+XGBoost,Random undersampling,F1,0.203,0.5
+XGBoost,Class weight,F1,0.2391,0.5
+XGBoost,SMOTE,F1,0.2187,0.5
+Logistic Regression,None,Accuracy,0.9499,0.5
+Logistic Regression,Random undersampling,Accuracy,0.7352,0.5
+Logistic Regression,Class weight,Accuracy,0.751,0.5
+Logistic Regression,SMOTE,Accuracy,0.7546,0.5
+Random Forest,None,Accuracy,0.9507,0.5
+Random Forest,Random undersampling,Accuracy,0.7129,0.5
+Random Forest,Class weight,Accuracy,0.9012,0.5
+Random Forest,SMOTE,Accuracy,0.9293,0.5
+XGBoost,None,Accuracy,0.9507,0.5
+XGBoost,Random undersampling,Accuracy,0.7095,0.5
+XGBoost,Class weight,Accuracy,0.8082,0.5
+XGBoost,SMOTE,Accuracy,0.9133,0.5

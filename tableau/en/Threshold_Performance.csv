@@ -1,0 +1,49 @@
+﻿Model,Imbalance Handling,Threshold Method,Metric,Value
+Logistic Regression,Random undersampling,Default,Recall,0.7992
+Logistic Regression,Random undersampling,Target recall 0.80,Recall,0.7871
+Logistic Regression,Random undersampling,Target recall 0.90,Recall,0.9116
+Random Forest,Random undersampling,Default,Recall,0.8233
+Random Forest,Random undersampling,Target recall 0.80,Recall,0.8112
+Random Forest,Random undersampling,Target recall 0.90,Recall,0.8876
+XGBoost,Random undersampling,Default,Recall,0.759
+XGBoost,Random undersampling,Target recall 0.80,Recall,0.8153
+XGBoost,Random undersampling,Target recall 0.90,Recall,0.8956
+Logistic Regression,Class weight,Default,Recall,0.7871
+Logistic Regression,Class weight,Target recall 0.80,Recall,0.7912
+Logistic Regression,Class weight,Target recall 0.90,Recall,0.8956
+Logistic Regression,Random undersampling,Default,Precision,0.1325
+Logistic Regression,Random undersampling,Target recall 0.80,Precision,0.135
+Logistic Regression,Random undersampling,Target recall 0.90,Precision,0.106
+Random Forest,Random undersampling,Default,Precision,0.1259
+Random Forest,Random undersampling,Target recall 0.80,Precision,0.1285
+Random Forest,Random undersampling,Target recall 0.90,Precision,0.1067
+XGBoost,Random undersampling,Default,Precision,0.1172
+XGBoost,Random undersampling,Target recall 0.80,Precision,0.1154
+XGBoost,Random undersampling,Target recall 0.90,Precision,0.0942
+Logistic Regression,Class weight,Default,Precision,0.1385
+Logistic Regression,Class weight,Target recall 0.80,Precision,0.1375
+Logistic Regression,Class weight,Target recall 0.90,Precision,0.1094
+Logistic Regression,Random undersampling,Default,F1,0.2273
+Logistic Regression,Random undersampling,Target recall 0.80,F1,0.2305
+Logistic Regression,Random undersampling,Target recall 0.90,F1,0.19
+Random Forest,Random undersampling,Default,F1,0.2184
+Random Forest,Random undersampling,Target recall 0.80,F1,0.2219
+Random Forest,Random undersampling,Target recall 0.90,F1,0.1905
+XGBoost,Random undersampling,Default,F1,0.203
+XGBoost,Random undersampling,Target recall 0.80,F1,0.2022
+XGBoost,Random undersampling,Target recall 0.90,F1,0.1704
+Logistic Regression,Class weight,Default,F1,0.2356
+Logistic Regression,Class weight,Target recall 0.80,F1,0.2342
+Logistic Regression,Class weight,Target recall 0.90,F1,0.195
+Logistic Regression,Random undersampling,Default,Accuracy,0.7352
+Logistic Regression,Random undersampling,Target recall 0.80,Accuracy,0.7438
+Logistic Regression,Random undersampling,Target recall 0.90,Accuracy,0.6211
+Random Forest,Random undersampling,Default,Accuracy,0.7129
+Random Forest,Random undersampling,Target recall 0.80,Accuracy,0.7226
+Random Forest,Random undersampling,Target recall 0.90,Accuracy,0.6324
+XGBoost,Random undersampling,Default,Accuracy,0.7095
+XGBoost,Random undersampling,Target recall 0.80,Accuracy,0.6864
+XGBoost,Random undersampling,Target recall 0.90,Accuracy,0.5751
+Logistic Regression,Class weight,Default,Accuracy,0.751
+Logistic Regression,Class weight,Target recall 0.80,Accuracy,0.7479
+Logistic Regression,Class weight,Target recall 0.90,Accuracy,0.6397
